@@ -635,7 +635,7 @@ export default function Home() {
               <span className="bar-dot" />
               <span>Código fuente</span>
             </div>
-            <button className="run" onClick={() => start()}>▶ Compilar</button>
+            <button className="run" onClick={() => start()}>▶ Refrescar</button>
           </div>
           <div className="editor">
             <pre className="mirror" ref={mirrorRef} aria-hidden="true">
